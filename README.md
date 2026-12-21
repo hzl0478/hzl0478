@@ -1,4 +1,4 @@
-# Hi, I'm HZL (`hzl0478`)
+# Hi, I'm Zhenlin Huang (`hzl0478`)
 
 **M.S. Student in Electronic Information @ Hangzhou Dianzi University (HDU)** · Focusing on **Digital IC Design**, **AI Accelerator Architecture**, and **Hardware–Software Co-Design**.
 
