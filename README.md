@@ -1,16 +1,16 @@
 # Hi, I'm HZL (`hzl0478`)
 
-**M.S. Student in Electronic Information** · Focusing on **Digital IC Design**, **FPGA Hardware Acceleration**, and **AI Accelerator Architecture**.
+**M.S. Student in Electronic Information** · Focusing on **Digital IC Design**, **AI Accelerator Architecture**, and **Hardware–Software Co-Design**.
 
-电子信息方向在读研究生，聚焦**数字 IC 设计**、**FPGA 硬件加速**与**AI 芯片 / 加速器微架构**，同时探索本地优先、可跨平台迁移的个人 AI 工程工作流。
+电子信息方向在读研究生，聚焦**数字 IC 设计**、**AI 芯片 / 加速器微架构**与**软硬件协同**（正沿「数学基础 → 计算机体系结构/编译器/OS → VLSI 与 SRAM 电路」全栈深化），同时探索本地优先、跨平台的个人 AI 工程工作流。
 
 ---
 
 ## Focus Areas / 当前关注方向
 
-- **Digital IC & RTL Design**：Verilog / SystemVerilog 可综合设计、`valid/ready` 流控握手、PPA 优化、静态时序分析（STA）与跨时钟域（CDC）处理。
-- **AI Accelerator Architecture**：Roofline 性能分析、脉动阵列（Systolic Array）、WS/OS/IS 数据流、片上存储层次与双缓冲（Ping-Pong）访存隐藏、TPU 架构演进。
-- **AI Engineering Workflow**：纯文本 Markdown 知识库、跨 AI Agent 个人上下文管理、自动化脚本与文档工程。
+- **AI Accelerator Architecture**：Roofline 性能建模、脉动阵列（Systolic Array）与粒度权衡、BF16/INT8 算术、2D Torus 互联与 XLA 算子融合（已沉淀 Google TPU v1/v2/v3 论文精读）。
+- **Digital IC, VLSI & SRAM**：Verilog 可综合设计、`valid/ready` 握手、PPA 优化、STA/CDC、乒乓缓冲，并向 VLSI 物理层优化与 SRAM 电路设计延伸。
+- **Systems & AI Engineering**：计算机体系结构、操作系统与编译器基础；端边云嵌入式实践与隐私优先的多 Agent 上下文工作流。
 
 ---
 
@@ -18,7 +18,7 @@
 
 | Repository | Description / 简介 | Focus |
 | :--- | :--- | :--- |
-| **[ic-ai-chip-notes](https://github.com/hzl0478/ic-ai-chip-notes)** | Structured study notes on Digital IC fundamentals, AI accelerator architecture, and progressive Verilog labs.<br>数字 IC 核心基础、AI 芯片架构学习笔记与 6 个递进式 Verilog 实战练习清单。 | `Digital IC` · `AI Chip` · `RTL` |
+| **[ic-ai-chip-notes](https://github.com/hzl0478/ic-ai-chip-notes)** | Structured notes on Digital IC basics, Google TPU v1–v3 paper deep dives, full-stack hardware roadmap, and 6 progressive Verilog labs.<br>数字 IC 核心基础、Google TPU v1–v3 三篇经典论文精读对照、全栈硬件路线图与 6 个递进 Verilog 实战清单。 | `Digital IC` · `TPU` · `RTL` |
 | **[ai-profile-starter](https://github.com/hzl0478/ai-profile-starter)** | Privacy-first, cross-AI personal profile & knowledge base template with automated web prompt export and redline scanning.<br>注重隐私边界的跨 AI 个人档案与知识库开源模板，自带网页速贴导出与外置黑名单脱敏脚本。 | `AI Agent` · `PKM` · `Workflow` |
 
 ---
