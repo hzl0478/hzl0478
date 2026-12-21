@@ -1,8 +1,8 @@
 # Hi, I'm HZL (`hzl0478`)
 
-**M.S. Student in Electronic Information** · Focusing on **Digital IC Design**, **AI Accelerator Architecture**, and **Hardware–Software Co-Design**.
+**M.S. Student in Electronic Information @ Hangzhou Dianzi University (HDU)** · Focusing on **Digital IC Design**, **AI Accelerator Architecture**, and **Hardware–Software Co-Design**.
 
-电子信息方向在读研究生，聚焦**数字 IC 设计**、**AI 芯片 / 加速器微架构**与**软硬件协同**（正沿「数学基础 → 计算机体系结构/编译器/OS → VLSI 与 SRAM 电路」全栈深化），同时探索本地优先、跨平台的个人 AI 工程工作流。
+杭州电子科技大学（杭电）电子信息方向在读研究生，聚焦**数字 IC 设计**、**AI 芯片 / 加速器微架构**与**软硬件协同**（正沿「数学基础 → 计算机体系结构/编译器/OS → VLSI 与 SRAM 电路」全栈深化），同时探索本地优先、跨平台的个人 AI 工程工作流。
 
 ---
 
